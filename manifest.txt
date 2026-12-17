@@ -1,10 +1,10 @@
-version|2026.12.17
+version|2026.12.17b
 exe|F2A6ACD8990C6AEAD84E112EDC459752
+n|золотые медальоны закрывашек над головой
 n|плашка «Степан озвучка»
 n|голос «не хватает маны»
 n|вспышка, когда нет ноблесса
-n|бафы над сопартийцами
-f|Scryde\ManaClip.u|2992DF75712BF5489015CB41D4B543C2|u|-
+f|Scryde\ManaClip.u|537B560CE8F3D2F02A59683314892907|u|-
 f|Scryde\PvPCounter.u|0351832A5A542DC3363F7EB8645E18E0|u|-
 f|Scryde\PatchHub.u|88CEFBE9A670EAE7F6E045619D84762E|u|-
 f|Scryde\LootNotice.u|8E2E7B511B6B53AFCAAE3878C83C7D98|u|-
